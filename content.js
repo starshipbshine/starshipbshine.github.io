@@ -1685,20 +1685,16 @@ window.SSBS = {
   "contactUrl": "https://starshipbshine.grupo.jp/free3671040",
   "links": [
     {
+      "name": "Studio JAM",
+      "url": "https://www.facebook.com/kumamoto.studiojam/"
+    },
+    {
       "name": "Kumamoto Django",
       "url": "https://k-django.jp/"
     },
     {
       "name": "Live Space ZERO",
       "url": "https://livespacezero.jimdofree.com/"
-    },
-    {
-      "name": "FUKUOKA BEAT STATION",
-      "url": "http://beatstation.starfree.jp/"
-    },
-    {
-      "name": "Studio JAM",
-      "url": "https://www.facebook.com/kumamoto.studiojam/"
     },
     {
       "name": "Restaurant Bar CIB",
