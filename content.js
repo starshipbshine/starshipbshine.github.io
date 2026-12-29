@@ -1,4 +1,4 @@
-// Grupo 仮移行データ / Migration draft 2026-12-29
+// SSBS site data
 window.SSBS = {
   "news": [
     {
@@ -90,7 +90,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/",
       "status": "planned",
       "notesJa": "旧サイトに企画中と掲載。会場・時間・料金は未確認。",
-      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed."
+      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed.",
+      "id": "live-1",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2027-05-29",
@@ -103,7 +110,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/",
       "status": "planned",
       "notesJa": "旧サイトに企画中と掲載。会場・時間・料金は未確認。",
-      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed."
+      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed.",
+      "id": "live-2",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2027-04-17",
@@ -116,7 +130,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/",
       "status": "planned",
       "notesJa": "旧サイトに企画中と掲載。会場・時間・料金は未確認。",
-      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed."
+      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed.",
+      "id": "live-3",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2027-03-21",
@@ -129,7 +150,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/",
       "status": "planned",
       "notesJa": "旧サイトに企画中と掲載。会場・時間・料金は未確認。",
-      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed."
+      "notesEn": "Listed as tentative on the original website. Venue, time and prices unconfirmed.",
+      "id": "live-4",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-12-30",
@@ -142,7 +170,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7165093",
       "status": "announced",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-5",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-12-20",
@@ -155,7 +190,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7214064",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-6",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-11-14",
@@ -168,7 +210,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7148972",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-7",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-10-18",
@@ -181,7 +230,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7085566",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-8",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-10-03",
@@ -194,7 +250,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7101410",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-9",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-09-05",
@@ -207,7 +270,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7031730",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-10",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-07-12",
@@ -220,7 +290,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/7031711",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-11",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-05-23",
@@ -233,7 +310,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6872312",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-12",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-05-02",
@@ -246,7 +330,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6872285",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-13",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2026-02-08",
@@ -259,7 +350,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6813648",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-14",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-12-30",
@@ -272,7 +370,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6785430",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-15",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-11-23",
@@ -285,7 +390,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6576221",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-16",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-11-15",
@@ -298,7 +410,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6607158",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-17",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-10-19",
@@ -311,7 +430,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6549668",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-18",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-09-23",
@@ -324,7 +450,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/6539302",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-19",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-08-23",
@@ -337,7 +470,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/6395505",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-20",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-07-20",
@@ -350,7 +490,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/6539298",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-21",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-07-13",
@@ -363,7 +510,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/6539299",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-22",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-04-20",
@@ -376,7 +530,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/5632532",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-23",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2025-01-12",
@@ -389,7 +550,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/5632525",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-24",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-11-23",
@@ -402,7 +570,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/5101950",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-25",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-11-16",
@@ -415,7 +590,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/5014559",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-26",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-10-20",
@@ -428,7 +610,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/5101935",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-27",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-10-05",
@@ -441,7 +630,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/5024751",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-28",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-09-22",
@@ -454,7 +650,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/5003763",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-29",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-07-13",
@@ -467,7 +670,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4922906",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-30",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-05-26",
@@ -480,7 +690,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4823336",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-31",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-02-18",
@@ -493,7 +710,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4673590",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-32",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-01-27",
@@ -506,7 +730,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4680976",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-33",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2024-01-06",
@@ -519,7 +750,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4650491",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-34",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-11-04",
@@ -532,7 +770,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4518282",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-35",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-10-29",
@@ -545,7 +790,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4524531",
       "status": "review",
       "notesJa": "記事タイトルは10/23、メンバー紹介・アルバムは10/29。10/29を仮採用、要確認。",
-      "notesEn": "Article title says Oct 23, member profile and album say Oct 29. Oct 29 tentatively used; verify."
+      "notesEn": "Article title says Oct 23, member profile and album say Oct 29. Oct 29 tentatively used; verify.",
+      "id": "live-36",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-08-27",
@@ -558,7 +810,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/4610380",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-37",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-07-22",
@@ -571,7 +830,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4415149",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-38",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-04-29",
@@ -584,7 +850,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4219550",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-39",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-04-23",
@@ -597,7 +870,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4322857",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-40",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2023-02-18",
@@ -610,7 +890,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4182703",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-41",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-11-19",
@@ -623,7 +910,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4039896",
       "status": "review",
       "notesJa": "旧サイト記事の年表記に誤記あり。写真アルバムの日付（2022年）を採用。",
-      "notesEn": "Original title contains a year typo; 2022 is based on the photo album."
+      "notesEn": "Original title contains a year typo; 2022 is based on the photo album.",
+      "id": "live-42",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-10-09",
@@ -636,7 +930,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/3991858",
       "status": "review",
       "notesJa": "旧サイト記事の年表記に誤記あり。写真アルバムの日付（2022年）を採用。",
-      "notesEn": "Original title contains a year typo; 2022 is based on the photo album."
+      "notesEn": "Original title contains a year typo; 2022 is based on the photo album.",
+      "id": "live-43",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-10-02",
@@ -649,7 +950,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/4063382",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-44",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-09-11",
@@ -662,7 +970,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/album/4039906",
       "status": "photo",
       "notesJa": "旧サイト写真アルバムの日付・会場名のみ。公演詳細は要確認。",
-      "notesEn": "Date and venue from photo album only. Event details pending."
+      "notesEn": "Date and venue from photo album only. Event details pending.",
+      "id": "live-45",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-07-09",
@@ -675,7 +990,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/3857066",
       "status": "review",
       "notesJa": "旧サイト記事の年表記に誤記あり。写真アルバムの日付（2022年）を採用。",
-      "notesEn": "Original title contains a year typo; 2022 is based on the photo album."
+      "notesEn": "Original title contains a year typo; 2022 is based on the photo album.",
+      "id": "live-46",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-07-02",
@@ -688,7 +1010,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/3822635",
       "status": "review",
       "notesJa": "旧サイト記事の年表記に誤記あり。写真アルバムの日付（2022年）を採用。",
-      "notesEn": "Original title contains a year typo; 2022 is based on the photo album."
+      "notesEn": "Original title contains a year typo; 2022 is based on the photo album.",
+      "id": "live-47",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-02-26",
@@ -701,7 +1030,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/3670925",
       "status": "review",
       "notesJa": "旧サイト記事の年表記に誤記あり。写真アルバムの日付（2022年）を採用。",
-      "notesEn": "Original title contains a year typo; 2022 is based on the photo album."
+      "notesEn": "Original title contains a year typo; 2022 is based on the photo album.",
+      "id": "live-48",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2022-01-22",
@@ -714,7 +1050,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/3650983",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-49",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     },
     {
       "date": "2021-10-17",
@@ -727,7 +1070,14 @@ window.SSBS = {
       "url": "https://starshipbshine.grupo.jp/blog/3519961",
       "status": "archive",
       "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing."
+      "notesEn": "Original event listing.",
+      "id": "live-50",
+      "photos": [],
+      "poster": "",
+      "announcement": false,
+      "announcementDate": "",
+      "announcementJa": "",
+      "announcementEn": ""
     }
   ],
   "media": [
@@ -798,33 +1148,7 @@ window.SSBS = {
       "url": "https://youtu.be/28j7b33FZbI"
     }
   ],
-  "gallery": [
-    {
-      "src": "assets/20261017_SSBS_R2.webp",
-      "ja": "旧サイト掲載・バンド写真",
-      "en": "Band photo from original site"
-    },
-    {
-      "src": "assets/live-art.png",
-      "ja": "ライブビジュアル",
-      "en": "Live artwork"
-    },
-    {
-      "src": "assets/collage.png",
-      "ja": "アーティストコラージュ",
-      "en": "Artist collage"
-    },
-    {
-      "src": "assets/illustration.png",
-      "ja": "ステージイラスト",
-      "en": "Stage illustration"
-    },
-    {
-      "src": "assets/IMG_6937.webp",
-      "ja": "旧サイト掲載のSNS案内QR",
-      "en": "Social media QR from original site"
-    }
-  ],
+  "gallery": [],
   "socials": [
     {
       "name": "TuneCore Japan",
@@ -869,7 +1193,7 @@ window.SSBS = {
       "noteEn": "Link listed on TuneCore"
     }
   ],
-  "contactEmail": "",
+  "contactEmail": "starshipbshine7@gmail.com",
   "copy": {
     "genre": "TIMELESS ROCK",
     "taglineJa": "色褪せないロック、終わらない旅。",
@@ -884,10 +1208,10 @@ window.SSBS = {
     "profileNoteEn": "Summarized and translated from the original member profile. English wording and current status await approval.",
     "liveNoteJa": "旧公式サイトの掲載情報を移行。企画中＝未確定、過去掲載＝公演実施の個別確認は未完了、要確認＝日付等に相違あり。",
     "liveNoteEn": "Migrated from the original site. Planned = tentative; archived = event listing, not individually verified as held; review = conflicting details.",
-    "galleryNoteJa": "旧サイトの写真・制作ビジュアルと、元写真アルバムへのリンクを掲載。全写真のローカル保存は未完了です。",
-    "galleryNoteEn": "Photos and promotional artwork, with links to the original albums. Full local photo migration is pending.",
-    "contactJa": "出演依頼などのお問い合わせは、移行期間中は旧サイトのフォームをご利用ください。新しい連絡先は確認中です。",
-    "contactEn": "For booking and enquiries, use the original contact form during migration. New contact details are pending."
+    "galleryNoteJa": "ライブごとの写真アルバムを掲載します。",
+    "galleryNoteEn": "Explore photo albums from individual live shows.",
+    "contactJa": "チケット予約・出演オファーなど、バンドへのご連絡はこちらから。",
+    "contactEn": "Contact the band for ticket reservations, performance offers and other enquiries."
   },
   "images": {
     "hero": "assets/live-art.png",
@@ -938,6 +1262,22 @@ window.SSBS = {
       "noteJa": "連続リリース第1弾（旧サイト掲載）。発売日は要確認。",
       "noteEn": "First consecutive release, announced on original site. Exact release date pending.",
       "url": "https://music.apple.com/us/artist/starship-b-shine/1839052854"
+    },
+    {
+      "title": "SSBS1",
+      "type": "MINI ALBUM",
+      "cover": "assets/wordmark-reference.webp",
+      "captionJa": "ユーザー提供ジャケット画像（公開前に確認）",
+      "captionEn": "User-supplied cover artwork · approval pending",
+      "releaseDate": "",
+      "tracks": [
+        "セピア色のグラデーション",
+        "THE LONG GOODBYE",
+        "無音 -noisy lover-"
+      ],
+      "noteJa": "3曲の曲名は提供画像より。発売日・配信先は未確認。",
+      "noteEn": "Three tracks listed on the supplied artwork. Release date and distribution pending.",
+      "url": ""
     },
     {
       "title": "Virgin Mary (2022take)",
@@ -1388,5 +1728,6 @@ window.SSBS = {
       "name": "Restaurant Bar CIB",
       "url": "https://cib-co.jp/"
     }
-  ]
+  ],
+  "contactFormVersion": 1
 };
