@@ -40,7 +40,7 @@ window.SSBS = {
       "photo": "assets/okuno-00.webp"
     },
     {
-      "short": "Ba.",
+      "short": "Bs.",
       "ja": "ベース",
       "en": "Bass",
       "name": "Koichi Tsuruta (Koh)",
@@ -50,7 +50,7 @@ window.SSBS = {
       "photo": "assets/Koh-00.webp"
     },
     {
-      "short": "Dr.",
+      "short": "Ds.",
       "ja": "ドラム",
       "en": "Drums",
       "name": "Shu Oyama",
