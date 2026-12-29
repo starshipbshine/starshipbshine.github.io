@@ -1267,7 +1267,7 @@ window.SSBS = {
       ],
       "noteJa": "TuneCore掲載作品。ジャケット未取得。",
       "noteEn": "Release listed on TuneCore. Cover not downloaded.",
-      "url": "https://linkco.re/Guz6vS97?lang=ja"
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
     },
     {
       "title": "無音-noisy lover- (2022take)",
@@ -1281,7 +1281,7 @@ window.SSBS = {
       ],
       "noteJa": "TuneCore掲載作品。発売日・ジャケット要確認。",
       "noteEn": "Release listed on TuneCore. Date and cover pending.",
-      "url": "https://linkco.re/BgVz1N8c?lang=ja"
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
     }
   ],
   "photoAlbums": [
