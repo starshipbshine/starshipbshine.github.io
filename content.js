@@ -7,7 +7,7 @@ window.SSBS = {
       "en": "Second consecutive release: The Long Goodbye",
       "detailJa": "旧サイト掲載：各音楽配信サービスで配信中。Apple Musicでは2026年12月20日発売と掲載。",
       "detailEn": "Announced on the original website; available on streaming services. Apple Music lists 20 December 2026.",
-      "url": "https://music.apple.com/us/artist/starship-b-shine/1839052854"
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
     },
     {
       "date": "",
@@ -15,16 +15,8 @@ window.SSBS = {
       "en": "First consecutive release: Sepia Irono Gradation",
       "detailJa": "旧サイト掲載：各音楽配信サービスで配信中。",
       "detailEn": "Announced on the original site and available on streaming services.",
-      "url": "https://starshipbshine.grupo.jp/"
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
     },
-    {
-      "date": "",
-      "ja": "新公式サイト・移行プレビュー",
-      "en": "New site migration preview",
-      "detailJa": "掲載内容は旧サイトから仮移行。未確認の項目は公開前に要確認。",
-      "detailEn": "Preliminary migration from the original website. Unverified details require review before launch.",
-      "url": "https://starshipbshine.grupo.jp/"
-    }
   ],
   "members": [
     {
