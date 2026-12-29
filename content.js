@@ -1239,7 +1239,7 @@ window.SSBS = {
       ],
       "noteJa": "連続リリース第2弾（旧サイト掲載）。発売日はApple Music表記。",
       "noteEn": "Second consecutive release, announced on original site. Release date from Apple Music.",
-      "url": "https://music.apple.com/us/artist/starship-b-shine/1839052854"
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
     },
     {
       "title": "セピア色のグラデーション",
@@ -1253,7 +1253,7 @@ window.SSBS = {
       ],
       "noteJa": "連続リリース第1弾（旧サイト掲載）。発売日は要確認。",
       "noteEn": "First consecutive release, announced on original site. Exact release date pending.",
-      "url": "https://music.apple.com/us/artist/starship-b-shine/1839052854"
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
     },
     {
       "title": "Virgin Mary (2022take)",
