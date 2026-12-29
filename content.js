@@ -940,22 +940,6 @@ window.SSBS = {
       "url": "https://music.apple.com/us/artist/starship-b-shine/1839052854"
     },
     {
-      "title": "SSBS1",
-      "type": "MINI ALBUM",
-      "cover": "assets/wordmark-reference.webp",
-      "captionJa": "ユーザー提供ジャケット画像（公開前に確認）",
-      "captionEn": "User-supplied cover artwork · approval pending",
-      "releaseDate": "",
-      "tracks": [
-        "セピア色のグラデーション",
-        "THE LONG GOODBYE",
-        "無音 -noisy lover-"
-      ],
-      "noteJa": "3曲の曲名は提供画像より。発売日・配信先は未確認。",
-      "noteEn": "Three tracks listed on the supplied artwork. Release date and distribution pending.",
-      "url": ""
-    },
-    {
       "title": "Virgin Mary (2022take)",
       "type": "SINGLE",
       "cover": "",
