@@ -1,15 +1,23 @@
 window.SSBS = {
   "news": [
     {
-      "date": "",
+      "date": "2027-01-01",
+      "ja": "連続リリース第3弾「無音 -Noisy Lover-」配信準備中",
+      "en": " Third consecutive releases — “Silence -Noisy Lover-”",
+      "detailJa": "2027年1月リリース予定",
+      "detailEn": "Coming January 2027.",
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official?lang=ja"
+    },
+    {
+      "date": "2026-12-21",
       "ja": "連続リリース第2弾「The Long Goodbye」配信",
       "en": "Second consecutive release: The Long Goodbye",
-      "detailJa": "旧サイト掲載：各音楽配信サービスで配信中。Apple Musicでは2026年12月20日発売と掲載。",
-      "detailEn": "Announced on the original website; available on streaming services. Apple Music lists 20 December 2026.",
+      "detailJa": "各音楽配信サービスで配信中。Apple Musicでは2026年12月20日発売と掲載。",
+      "detailEn": "Available on streaming services. Apple Music lists 20 December 2026.",
       "url": "https://linkco.re/7C533dV2?lang=ja"
     },
     {
-      "date": "",
+      "date": "2026-12-01",
       "ja": "連続リリース第1弾「セピア色のグラデーション」配信",
       "en": "First consecutive release: Sepia Irono Gradation",
       "detailJa": "旧サイト掲載：各音楽配信サービスで配信中。",
@@ -1308,12 +1316,26 @@ window.SSBS = {
   },
   "albums": [
     {
+      "title": "無音 - noisy lover -",
+      "type": "SINGLE",
+      "cover": "assets/upload-myceape0-aj67w5.png",
+      "captionJa": "",
+      "captionEn": "",
+      "releaseDate": "",
+      "tracks": [
+        "無音 - noisy lover - / Silence - Noisy Lover -"
+      ],
+      "noteJa": "無音 - noisy lover - ",
+      "noteEn": "Silence - Noisy Lover -",
+      "url": "https://www.tunecore.co.jp/artists/ssbs_official?lang=ja"
+    },
+    {
       "title": "The Long Goodbye",
       "type": "SINGLE",
       "cover": "assets/IMG_7523.webp",
       "captionJa": "旧サイト掲載のジャケット",
       "captionEn": "Cover from original site",
-      "releaseDate": "2026-12-20",
+      "releaseDate": "2026-12-21",
       "tracks": [
         "The Long Goodbye"
       ],
@@ -1325,9 +1347,9 @@ window.SSBS = {
       "title": "セピア色のグラデーション",
       "type": "SINGLE",
       "cover": "assets/IMG_2291.webp",
-      "captionJa": "旧サイト掲載のジャケット",
-      "captionEn": "Cover from original site",
-      "releaseDate": "",
+      "captionJa": "ジャケット",
+      "captionEn": "Cover",
+      "releaseDate": "2026-11-01",
       "tracks": [
         "セピア色のグラデーション"
       ],
