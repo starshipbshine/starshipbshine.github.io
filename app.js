@@ -30,7 +30,7 @@ if(asset(im.rocket))document.querySelector('link[rel="icon"]').href=asset(im.roc
 const d=data.design||{},desMap={background:"--bg",surface:"--surface",silver:"--silver",muted:"--muted",blue:"--blue",line:"--line",red:"--red",glow:"--glow"};for(const [k,v] of Object.entries(desMap))if(/^#[0-9a-f]{6}$/i.test(d[k]))document.documentElement.style.setProperty(v,d[k]);
 if(Number.isFinite(+d.fontSize))document.documentElement.style.fontSize=Math.min(22,Math.max(14,+d.fontSize))+"px";
 if(Number.isFinite(+d.heroSize))document.documentElement.style.setProperty("--hero-scale",Math.min(100,Math.max(45,+d.heroSize))+"%");
-if(d.previewNotice===false){document.querySelectorAll(".ticker .jp,.ticker .en,footer p .jp,footer p .en").forEach(e=>e.hidden=true)}
+if(d.previewNotice===false){document.querySelectorAll(".ticker .jp,.ticker .en,footer > p .jp,footer > p .en").forEach(e=>e.hidden=true)}
 function empty(ja,en){return bilingual("div",ja,en,"empty")}
 function setLang(l){if(!["both","ja","en"].includes(l))l="both";document.documentElement.dataset.lang=l;document.documentElement.lang=l==="en"?"en":"ja";document.querySelectorAll("#contact-subject option[data-ja]").forEach(o=>{o.textContent=l==="ja"?o.dataset.ja:l==="en"?o.dataset.en:o.dataset.ja+" / "+o.dataset.en});document.querySelectorAll("[data-language]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.language===l)));try{localStorage.setItem("ssbs-lang",l)}catch{}}
 document.querySelectorAll("[data-language]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.language)));try{setLang(localStorage.getItem("ssbs-lang")||"both")}catch{setLang("both")}
@@ -60,4 +60,23 @@ function contactMessageURL(recipient,name,email,topic,message){const [ja,en]=con
 function contactFeedback(ja,en){contactStatus.replaceChildren(bilingual("span",ja,en))}
 if(contactForm&&contactSubmit){contactSubmit.disabled=!emailOK;contactForm.addEventListener("submit",e=>{e.preventDefault();if(!emailOK||!contactForm.reportValidity())return;const name=$("contact-name").value.trim(),email=$("contact-email").value.trim(),topic=$("contact-subject").value,message=$("contact-message").value.trim();if(!name||!email||!Object.hasOwn(contactTopics,topic)||!message){contactFeedback("すべての必須項目を入力してください。","Please complete all required fields.");return}contactFeedback("メールアプリで内容をご確認のうえ、送信してください。まだ送信されていません。","Check the email in your mail app and send it. It has not been sent yet.");window.location.href=contactMessageURL(mailAddress,name,email,topic,message)});if(!emailOK)contactFeedback("メール送信先は設定中です。","The contact email is not configured yet.")}
 if(emailOK){let a=el("a","contact-email-link",mailAddress);a.href="mailto:"+mailRecipient(mailAddress);$("contact-link").append(a)}else if(validWeb(data.contactUrl)){let a=link(data.contactUrl,"CONTACT FORM / 旧サイトのお問い合わせ");a.className="outline";$("contact-link").append(a)}
+// Public, shared visitor statistics via a dedicated GoatCounter account.
+// In the local site manager and file previews, never send tracking requests.
+(function accessCounter(){
+ const panel=$("access-counter"),status=$("counter-status");if(!panel||!status)return;
+ const config=data.counter||{};if(config.enabled===false){panel.hidden=true;return;}
+ const setStatus=(ja,en)=>status.replaceChildren(bilingual("span",ja,en));
+ const code=String(config.account||"").trim().toLowerCase();
+ if(!/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(code)){setStatus("集計準備中","Preparing statistics");return;}
+ if(window.SSBS_ASSETS||location.protocol!=="https:"||window.top!==window.self){setStatus("プレビュー（集計対象外）","Preview — not counted");return;}
+ const origin="https://"+code+".goatcounter.com";
+ const today=new Date();const jpDate=t=>new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
+ const day=jpDate(today),prev=jpDate(new Date(today.getTime()-86400000));
+ const pixel=el("img");pixel.hidden=true;pixel.alt="";pixel.width=1;pixel.height=1;pixel.referrerPolicy="no-referrer";pixel.src=origin+"/count?p="+encodeURIComponent(location.pathname||"/");document.body.append(pixel);
+ const fields=[[$("counter-total"),""],[$("counter-today"),"?start="+day+"&end="+day],[$("counter-yesterday"),"?start="+prev+"&end="+prev]];
+ setStatus("集計中…","Loading…");
+ async function readCount([target,query]){const r=await fetch(origin+"/counter/TOTAL.json"+query,{credentials:"omit",referrerPolicy:"no-referrer"});if(!r.ok)throw Error("Counter unavailable");const value=(await r.json()).count;if(!/^[0-9][0-9,.\s]*$/.test(String(value)))throw Error("Invalid counter response");target.textContent=String(value);}
+ Promise.allSettled(fields.map(readCount)).then(results=>{if(results.some(x=>x.status==="rejected"))setStatus("一部の集計値を取得できません（—）","Some statistics unavailable (—)");else setStatus("アクセス集計（日本時間・更新に時間差があります）","Visitor statistics · Japan time · delayed updates");});
+})();
+
 })();

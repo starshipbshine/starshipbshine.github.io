@@ -1,4 +1,3 @@
-// SSBS site data
 window.SSBS = {
   "news": [
     {
@@ -7,7 +6,7 @@ window.SSBS = {
       "en": "Second consecutive release: The Long Goodbye",
       "detailJa": "旧サイト掲載：各音楽配信サービスで配信中。Apple Musicでは2026年12月20日発売と掲載。",
       "detailEn": "Announced on the original website; available on streaming services. Apple Music lists 20 December 2026.",
-      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
+      "url": "https://linkco.re/7C533dV2?lang=ja"
     },
     {
       "date": "",
@@ -15,8 +14,8 @@ window.SSBS = {
       "en": "First consecutive release: Sepia Irono Gradation",
       "detailJa": "旧サイト掲載：各音楽配信サービスで配信中。",
       "detailEn": "Announced on the original site and available on streaming services.",
-      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
-    },
+      "url": "https://linkco.re/X9A67qbU?lang=ja"
+    }
   ],
   "members": [
     {
@@ -50,7 +49,7 @@ window.SSBS = {
       "photo": "assets/Koh-00.webp"
     },
     {
-      "short": "Ds.",
+      "short": "DS.",
       "ja": "ドラム",
       "en": "Drums",
       "name": "Shu Oyama",
@@ -164,8 +163,89 @@ window.SSBS = {
       "notesJa": "旧サイトの公演記事。",
       "notesEn": "Original event listing.",
       "id": "live-5",
-      "photos": [],
-      "poster": "",
+      "photos": [
+        {
+          "src": "assets/upload-myb6p4bd-1er8mb4.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4bq-1dgjkt2.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4bs-v4wozu.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4c1-1y9gqbh.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4cb-x4mst.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4ck-3sjum6.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4ct-ckus9n.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4d1-1kzmeht.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4da-a7r9ty.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4dk-19r4uyt.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4dt-jorkum.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4e3-1900mc5.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4eb-f5fpul.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4ej-1pkjhgk.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4er-13mjbqc.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myb6p4ez-13p5udp.jpg",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-myb69i8v-146yvy6.jpg",
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
@@ -1190,16 +1270,16 @@ window.SSBS = {
     "genre": "TIMELESS ROCK",
     "taglineJa": "色褪せないロック、終わらない旅。",
     "taglineEn": "TIMELESS ROCK, ENDLESS JOURNEY",
-    "heroCaptionJa": "既存プロモーションアート・仮掲載",
-    "heroCaptionEn": "Promotional artwork · preview",
+    "heroCaptionJa": "",
+    "heroCaptionEn": "",
     "profileTitleJa": "記憶と星のあいだ。",
     "profileTitleEn": "Between memory\nand the stars.",
     "profileJa": "2021年5月、熊本で結成。時代を超えて響くロックを届けるバンド。熊本・福岡を中心に活動。2023年に奥野慎次郎、2025年1月に小山柊が加入。船津祐樹は休養中。初代ドラマーは古澤由裕（Bravo）。",
     "profileEn": "Formed in Kumamoto in May 2021, SSBS delivers timeless rock, performing mainly in Kumamoto and Fukuoka. Shinjiro Okuno joined in 2023, and Shu Oyama in January 2025. Founding guitarist Yuki Funatsu is on hiatus; the original drummer was Bravo Furusawa.",
-    "profileNoteJa": "旧サイトのメンバー紹介を要約・英訳しました。英訳と近況は公開前に確認してください。",
-    "profileNoteEn": "Summarized and translated from the original member profile. English wording and current status await approval.",
-    "liveNoteJa": "旧公式サイトの掲載情報を移行。企画中＝未確定、過去掲載＝公演実施の個別確認は未完了、要確認＝日付等に相違あり。",
-    "liveNoteEn": "Migrated from the original site. Planned = tentative; archived = event listing, not individually verified as held; review = conflicting details.",
+    "profileNoteJa": "",
+    "profileNoteEn": "",
+    "liveNoteJa": "",
+    "liveNoteEn": "",
     "galleryNoteJa": "ライブごとの写真アルバムを掲載します。",
     "galleryNoteEn": "Explore photo albums from individual live shows.",
     "contactJa": "チケット予約・出演オファーなど、バンドへのご連絡はこちらから。",
@@ -1239,7 +1319,7 @@ window.SSBS = {
       ],
       "noteJa": "連続リリース第2弾（旧サイト掲載）。発売日はApple Music表記。",
       "noteEn": "Second consecutive release, announced on original site. Release date from Apple Music.",
-      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
+      "url": "https://linkco.re/7C533dV2?lang=ja"
     },
     {
       "title": "セピア色のグラデーション",
@@ -1253,7 +1333,7 @@ window.SSBS = {
       ],
       "noteJa": "連続リリース第1弾（旧サイト掲載）。発売日は要確認。",
       "noteEn": "First consecutive release, announced on original site. Exact release date pending.",
-      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
+      "url": "https://linkco.re/X9A67qbU?lang=ja"
     },
     {
       "title": "Virgin Mary (2022take)",
@@ -1265,9 +1345,9 @@ window.SSBS = {
       "tracks": [
         "Virgin Mary (2022take)"
       ],
-      "noteJa": "TuneCore掲載作品。ジャケット未取得。",
-      "noteEn": "Release listed on TuneCore. Cover not downloaded.",
-      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
+      "noteJa": "",
+      "noteEn": "",
+      "url": "https://linkco.re/Guz6vS97?lang=ja"
     },
     {
       "title": "無音-noisy lover- (2022take)",
@@ -1279,9 +1359,9 @@ window.SSBS = {
       "tracks": [
         "無音-noisy lover- (2022take)"
       ],
-      "noteJa": "TuneCore掲載作品。発売日・ジャケット要確認。",
-      "noteEn": "Release listed on TuneCore. Date and cover pending.",
-      "url": "https://www.tunecore.co.jp/artists/ssbs_official"
+      "noteJa": "",
+      "noteEn": "",
+      "url": "https://linkco.re/BgVz1N8c?lang=ja"
     }
   ],
   "photoAlbums": [
@@ -1685,10 +1765,6 @@ window.SSBS = {
   "contactUrl": "https://starshipbshine.grupo.jp/free3671040",
   "links": [
     {
-      "name": "Studio JAM",
-      "url": "https://www.facebook.com/kumamoto.studiojam/"
-    },
-    {
       "name": "Kumamoto Django",
       "url": "https://k-django.jp/"
     },
@@ -1697,9 +1773,21 @@ window.SSBS = {
       "url": "https://livespacezero.jimdofree.com/"
     },
     {
+      "name": "FUKUOKA BEAT STATION",
+      "url": "http://beatstation.starfree.jp/"
+    },
+    {
+      "name": "Studio JAM",
+      "url": "https://www.facebook.com/kumamoto.studiojam/"
+    },
+    {
       "name": "Restaurant Bar CIB",
       "url": "https://cib-co.jp/"
     }
   ],
-  "contactFormVersion": 1
+  "contactFormVersion": 1,
+  "counter": {
+    "enabled": true,
+    "account": ""
+  }
 };
