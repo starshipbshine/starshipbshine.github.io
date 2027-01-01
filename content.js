@@ -1810,6 +1810,6 @@ window.SSBS = {
   "contactFormVersion": 1,
   "counter": {
     "enabled": true,
-    "account": ""
+    "account": "ssbs"
   }
 };
