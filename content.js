@@ -838,8 +838,104 @@ window.SSBS = {
       "notesJa": "旧サイトの公演記事。",
       "notesEn": "Original event listing.",
       "id": "live-12",
-      "photos": [],
-      "poster": "",
+      "photos": [
+        {
+          "src": "assets/upload-mye6xiwg-tjifko.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xiwi-17kuc16.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xj70-1kox7tp.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjkk-1mskwof.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjl1-1uze28x.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjnm-qs1kae.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjsc-euakw3.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjsf-rcbhrc.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjus-1pfbofp.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xjwa-1mieudb.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xk0l-n9p1un.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xk1z-atvg62.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xk7x-mu1w8s.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xkg2-1rh0pj9.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xkg9-tj7v6.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xkh2-13u7dy5.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xkh4-s38tna.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xkhn-19okrqc.jpg",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mye6xkiz-r3iae1.jpg",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-mye6x5w0-832hxy.jpg",
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
