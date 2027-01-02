@@ -97,7 +97,8 @@ if(emailOK){let a=el("a","contact-email-link",mailAddress);a.href="mailto:"+mail
  const today=new Date();const jpDate=t=>new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).format(t);
  const day=jpDate(today),prev=jpDate(new Date(today.getTime()-86400000));
  const pixel=el("img");pixel.hidden=true;pixel.alt="";pixel.width=1;pixel.height=1;pixel.referrerPolicy="no-referrer";pixel.src=origin+"/count?p="+encodeURIComponent(location.pathname||"/");document.body.append(pixel);
- const fields=[[$("counter-total"),""],[$("counter-today"),"?start="+day+"&end="+day],[$("counter-yesterday"),"?start="+prev+"&end="+prev]];
+ // The public counter uses date boundaries: today starts at day; yesterday ends at the start of today.
+ const fields=[[$("counter-total"),""],[$("counter-today"),"?start="+day],[$("counter-yesterday"),"?start="+prev+"&end="+day]];
  setStatus("集計中…","Loading…");
  async function readCount([target,query]){const r=await fetch(origin+"/counter/TOTAL.json"+query,{credentials:"omit",referrerPolicy:"no-referrer"});if(!r.ok)throw Error("Counter unavailable");const value=(await r.json()).count;if(!/^[0-9][0-9,.\s]*$/.test(String(value)))throw Error("Invalid counter response");target.textContent=String(value);}
  Promise.allSettled(fields.map(readCount)).then(results=>{if(results.some(x=>x.status==="rejected"))setStatus("一部の集計値を取得できません（—）","Some statistics unavailable (—)");else setStatus("アクセス集計（日本時間・更新に時間差があります）","Visitor statistics · Japan time · delayed updates");});
