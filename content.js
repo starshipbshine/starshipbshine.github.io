@@ -475,7 +475,7 @@ window.SSBS = {
         }
       ],
       "poster": "assets/upload-myclfdjh-16g1rym.avif",
-      "announcement": true,
+      "announcement": false,
       "announcementDate": "2027-01-01",
       "announcementJa": "",
       "announcementEn": "",
