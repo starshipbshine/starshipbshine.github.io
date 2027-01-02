@@ -2041,15 +2041,6 @@ window.SSBS = {
   ],
   "photoAlbums": [
     {
-      "date": "2026-05-23",
-      "ja": "B9 V1",
-      "en": "B9 V1",
-      "url": "https://starshipbshine.grupo.jp/album/6983586",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
       "date": "2026-05-02",
       "ja": "Django",
       "en": "Django",
