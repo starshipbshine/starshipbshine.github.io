@@ -4,8 +4,8 @@ window.SSBS = {
       "date": "2027-01-01",
       "ja": "連続リリース第3弾「無音 -Noisy Lover-」配信準備中",
       "en": " Third consecutive releases — “Silence -Noisy Lover-”",
-      "detailJa": "2027年1月リリース予定",
-      "detailEn": "Coming January 2027.",
+      "detailJa": "2027年1月3日リリース予定",
+      "detailEn": "Scheduled for release on January 3, 2027",
       "url": "https://www.tunecore.co.jp/artists/ssbs_official?lang=ja"
     },
     {
@@ -341,7 +341,7 @@ window.SSBS = {
       "venueEn": "Uto Marina",
       "time": "OPEN 09:50  START 10:00",
       "price": "Free",
-      "url": "https://starshipbshine.grupo.jp/blog/7148972",
+      "url": "",
       "status": "confirmed",
       "notesJa": "",
       "notesEn": "",
@@ -393,7 +393,7 @@ window.SSBS = {
       "announcementDate": "2027-01-01",
       "announcementJa": "",
       "announcementEn": "",
-      "mapAddress": "〒869-3173 熊本県宇土市下網田町３０８４−１",
+      "mapAddress": "",
       "mapUrl": "https://maps.app.goo.gl/L351JMjG4rsgvEcw8",
       "mapEmbed": "",
       "performersJa": "・宇土中・高吹奏楽部\n・THE SINGERS\n・Niicky Boriban\n・気まぐれ with P\n・LUNATIC jp\n・STARSHIP B SHINE\n・Takuya Nagabuchi\n・NOBU",
@@ -792,7 +792,7 @@ window.SSBS = {
       "announcementEn": "",
       "performersJa": "・SNARE\n・Rt.Lowers\n・SPRING-MAN\n・Melt in Sound\n・肥後神殿\n・Atmic Mew\n・SHIROST\n・ヤンキーオリンピック\n・NO FILTER\n・Noct-on\n・GHEME\n・VARS\n・トカレフ侍\n・STRANGE FELLOWS\n・SS！ MARK Ⅲ！　（福岡）\n・ne-co…\n・STARSHIP B SHINE",
       "performersEn": "・SNARE\n・Rt.Lowers\n・SPRING-MAN\n・Melt in Sound\n・Higo Shinden\n・Atmic Mew\n・SHIROST\n・Yankee Olympic\n・NO FILTER\n・Noct-on\n・GHEME\n・VARS\n・Tokarev Samurai\n・STRANGE FELLOWS\n・SS! MARK III! (Fukuoka)\n・ne-co…\n・STARSHIP B SHINE",
-      "mapAddress": "〒860-0846 熊本県熊本市中央区城東町５−１３",
+      "mapAddress": "",
       "mapUrl": "https://maps.app.goo.gl/5sTKheYNu5AHE534A",
       "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13413.921453639681!2d130.70052366762627!3d32.80603497842166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f40f2b20db95%3A0x912e1c5e2053a1be!2z54aK5pysIEIuOQ!5e0!3m2!1sja!2sjp!4v1798860961981!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
@@ -817,7 +817,7 @@ window.SSBS = {
       "announcementEn": "",
       "performersJa": "・しょちゃ\n・DELAY\n・暁のLys\n・STARSHIP B SHINE",
       "performersEn": "・Shocha\n・DELAY\n・Akatsuki no Lys\n・STARSHIP B SHINE",
-      "mapAddress": "〒860-0803 熊本県熊本市中央区新市街６−２",
+      "mapAddress": "",
       "mapUrl": "https://maps.app.goo.gl/yctB1Fa3vYgCBA7S8",
       "mapEmbed": ""
     },
@@ -1685,67 +1685,100 @@ window.SSBS = {
       "ja": "2026/5/23 SSBS Live @ B9 V1",
       "en": "2026/5/23 SSBS Live @ B9 V1",
       "type": "link",
-      "url": "https://youtu.be/1jhwFMIHjrE?feature=shared"
+      "url": "https://youtu.be/1jhwFMIHjrE?feature=shared",
+      "eventDate": "2026-05-23",
+      "eventJa": "SSBS Live @ B9",
+      "eventEn": "SSBS Live @ B9"
     },
     {
       "ja": "2025/11/23 SSBS Live @ JAM",
       "en": "2025/11/23 SSBS Live @ JAM",
       "type": "link",
-      "url": "https://youtu.be/JlgzX6_B3qM"
+      "url": "https://youtu.be/JlgzX6_B3qM",
+      "eventDate": "2025-11-23",
+      "eventJa": "SSBS Live @ JAM",
+      "eventEn": "SSBS Live @ JAM"
     },
     {
       "ja": "2025/11/15 SSBS Live @ Django",
       "en": "2025/11/15 SSBS Live @ Django",
       "type": "link",
-      "url": "https://youtu.be/IhFTkj-VMo0"
+      "url": "https://youtu.be/IhFTkj-VMo0",
+      "eventDate": "2025-11-15",
+      "eventJa": "SSBS Live @ Django",
+      "eventEn": "SSBS Live @ Django"
     },
     {
       "ja": "2024/11/16 還暦Party / STARSHIP B SHINE",
       "en": "2024/11/16 60th Birthday Party / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://www.youtube.com/watch?v=7FIA7wAnDbg"
+      "url": "https://www.youtube.com/watch?v=7FIA7wAnDbg",
+      "eventDate": "2024-11-16",
+      "eventJa": "還暦Party",
+      "eventEn": "60th Birthday Party"
     },
     {
       "ja": "2025/01/12 演るもん！クマモト #6 DAY2 / STARSHIP B SHINE",
       "en": "2025/01/12 Yarumon! Kumamoto #6 DAY2 / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://www.youtube.com/live/SkOyovY1ne8?si=kpI8lJgy3B-7LHC3&t=20490"
+      "url": "https://www.youtube.com/live/SkOyovY1ne8?si=kpI8lJgy3B-7LHC3&t=20490",
+      "eventDate": "2025-01-12",
+      "eventJa": "演るもん！クマモト #6 DAY2",
+      "eventEn": "Yarumon! Kumamoto #6 DAY2"
     },
     {
       "ja": "2025/07/20 演るもん！クマモト #7 DAY2 / STARSHIP B SHINE",
       "en": "2025/07/20 Yarumon! Kumamoto #7 DAY2 / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://www.youtube.com/live/4K0EGAdKAnA?si=2FGKW8cQpfKrTL7Q&t=16463"
+      "url": "https://www.youtube.com/live/4K0EGAdKAnA?si=2FGKW8cQpfKrTL7Q&t=16463",
+      "eventDate": "2025-07-20",
+      "eventJa": "演るもん！クマモト #7 DAY2",
+      "eventEn": "Yarumon! Kumamoto #7 DAY2"
     },
     {
       "ja": "SSBS / STARSHIP B SHINE",
       "en": "SSBS / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://youtu.be/K9KOfjw6_W8"
+      "url": "https://youtu.be/K9KOfjw6_W8",
+      "eventDate": "",
+      "eventJa": "",
+      "eventEn": ""
     },
     {
       "ja": "FAKE / STARSHIP B SHINE",
       "en": "FAKE / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://youtu.be/f4W5eTmwrjE"
+      "url": "https://youtu.be/f4W5eTmwrjE",
+      "eventDate": "",
+      "eventJa": "",
+      "eventEn": ""
     },
     {
       "ja": "VIRGIN MARY / STARSHIP B SHINE",
       "en": "VIRGIN MARY / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://youtu.be/Ucw8WUhmCIM"
+      "url": "https://youtu.be/Ucw8WUhmCIM",
+      "eventDate": "",
+      "eventJa": "",
+      "eventEn": ""
     },
     {
       "ja": "DROWN UP IN THE TRAP / STARSHIP B SHINE",
       "en": "DROWN UP IN THE TRAP / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://youtu.be/leQSOpw4fc0"
+      "url": "https://youtu.be/leQSOpw4fc0",
+      "eventDate": "",
+      "eventJa": "",
+      "eventEn": ""
     },
     {
       "ja": "DRINK IT DOWN / STARSHIP B SHINE",
       "en": "DRINK IT DOWN / STARSHIP B SHINE",
       "type": "link",
-      "url": "https://youtu.be/28j7b33FZbI"
+      "url": "https://youtu.be/28j7b33FZbI",
+      "eventDate": "",
+      "eventJa": "",
+      "eventEn": ""
     }
   ],
   "gallery": [],
@@ -1841,7 +1874,7 @@ window.SSBS = {
       "cover": "assets/upload-myceape0-aj67w5.png",
       "captionJa": "",
       "captionEn": "",
-      "releaseDate": "",
+      "releaseDate": "2027-01-03",
       "tracks": [
         "無音 - noisy lover - / Silence - Noisy Lover -"
       ],
