@@ -1917,7 +1917,7 @@ window.SSBS = {
     {
       "title": "Virgin Mary (2022take)",
       "type": "SINGLE",
-      "cover": "",
+      "cover": "assets/upload-mye3yu4t-138ir75.png",
       "captionJa": "画像未取得",
       "captionEn": "Cover not downloaded",
       "releaseDate": "2025-09-11",
@@ -1931,7 +1931,7 @@ window.SSBS = {
     {
       "title": "無音-noisy lover- (2022take)",
       "type": "SINGLE",
-      "cover": "",
+      "cover": "assets/upload-mye3z3il-1u81g12.png",
       "captionJa": "画像未取得",
       "captionEn": "Cover not downloaded",
       "releaseDate": "",
