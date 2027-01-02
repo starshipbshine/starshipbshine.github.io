@@ -269,8 +269,8 @@ window.SSBS = {
       "performersJa": "・めめもり\n・刹那レアルタ\n・STARSHIP B SHINE",
       "performersEn": "・Mememori\n・Setsuna Realta\n・STARSHIP B SHINE",
       "mapUrl": "https://maps.app.goo.gl/YFv6SHP2uF5ftSAx5",
-      "mapAddress": "〒869-0431 熊本県宇土市本町４丁目１８",
-      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13432.172380814738!2d130.64281701804663!3d32.684899549282086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540890543ee6fcf%3A0x5f7bbffacf1eca89!2z6Z-z5qW96YWS5aC0c2luZ2Vy!5e0!3m2!1sja!2sjp!4v1798860523599!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
+      "mapAddress": "",
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13432.172380814738!2d130.64281701804663!3d32.684899549282086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540890543ee6fcf%3A0x5f7bbffacf1eca89!2z6Z-z5qW96YWS5aC0c2luZ2Vy!5e0!3m2!1sja!2sjp!4v1798862507271!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
     {
       "date": "2026-12-20",
@@ -281,13 +281,43 @@ window.SSBS = {
       "time": "OPEN 18:00 / START 18:30",
       "price": "ADV ¥2,500 / DOOR ¥3,000 + 1 drink",
       "url": "",
-      "status": "archive",
+      "status": "confirmed",
       "notesJa": "",
       "notesEn": "",
       "id": "live-6",
       "photos": [
         {
-          "src": "assets/upload-mydvbufs-cvzcec.webp",
+          "src": "assets/upload-mydx1bay-1gygbrv.png",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydx1bb3-nbqvx9.png",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydx1bb7-1chqmsn.png",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydx1bbc-srzqii.png",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydx1bbg-d6o1ug.png",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydx1bbl-cbkbvt.png",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydx3xkb-18zeiha.webp",
           "ja": "",
           "en": ""
         }
@@ -299,9 +329,9 @@ window.SSBS = {
       "announcementEn": "",
       "performersJa": "・Oh-Yeah\n・THE PROUDONES\n・SNARE\n・ROCKET QUEEN\n・STARSHIP B SHINE",
       "performersEn": "・Oh-Yeah\n・THE PROUDONES\n・SNARE\n・ROCKET QUEEN\n・STARSHIP B SHINE",
-      "mapAddress": "〒861-2102 熊本県熊本市東区沼山津１丁目１−２１",
+      "mapAddress": "",
       "mapUrl": "https://maps.app.goo.gl/Xx32DqAvN2J6ho9Z8",
-      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3354.5647308832094!2d130.77190367626378!3d32.77728227366365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f23e5a26bab3%3A0x882f5368d3d85a43!2sONE%20DROP%20Dining%20Studio!5e0!3m2!1sja!2sjp!4v1798860706075!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3354.5647308832094!2d130.77190367626378!3d32.77728227366365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f23e5a26bab3%3A0x882f5368d3d85a43!2sONE%20DROP%20Dining%20Studio!5e0!3m2!1sja!2sjp!4v1798863045022!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
     {
       "date": "2026-11-14",
@@ -365,7 +395,7 @@ window.SSBS = {
       "announcementEn": "",
       "mapAddress": "〒869-3173 熊本県宇土市下網田町３０８４−１",
       "mapUrl": "https://maps.app.goo.gl/L351JMjG4rsgvEcw8",
-      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3358.890576587882!2d130.517450388855!3d32.66235590000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354062a5f6b39f99%3A0x892e77eaae15da80!2z5a6H5Zyf44Oe44Oq44O844OK!5e0!3m2!1sja!2sjp!4v1798860184535!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "mapEmbed": "",
       "performersJa": "・宇土中・高吹奏楽部\n・THE SINGERS\n・Niicky Boriban\n・気まぐれ with P\n・LUNATIC jp\n・STARSHIP B SHINE\n・Takuya Nagabuchi\n・NOBU",
       "performersEn": "・Uto Junior & Senior High School Wind Orchestra\n・THE SINGERS\n・Niicky Boriban\n・Kimagure with P\n・LUNATIC jp\n・STARSHIP B SHINE\n・Takuya Nagabuchi\n・NOBU"
     },
@@ -789,7 +819,7 @@ window.SSBS = {
       "performersEn": "・Shocha\n・DELAY\n・Akatsuki no Lys\n・STARSHIP B SHINE",
       "mapAddress": "〒860-0803 熊本県熊本市中央区新市街６−２",
       "mapUrl": "https://maps.app.goo.gl/yctB1Fa3vYgCBA7S8",
-      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3353.731562166906!2d130.70465117626514!3d32.79937627365489!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f472ea418079%3A0x993f998fa3033db1!2zTXVzaWMgQmFyIHNsYXAgKOODn-ODpeODvOOCuOODg-OCr-ODkOODvOODu-OCueODqeODg-ODlyk!5e0!3m2!1sja!2sjp!4v1798861270428!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
+      "mapEmbed": ""
     },
     {
       "date": "2026-05-23",
