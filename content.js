@@ -1814,22 +1814,20 @@ window.SSBS = {
       "noteEn": "Link listed on TuneCore"
     },
     {
-      "name": "Facebook",
-      "url": "",
-      "noteJa": "旧サイトQRのURLは未確認",
-      "noteEn": "URL pending verification"
+      "name": "amazon music",
+      "url": "https://music.amazon.co.jp/artists/B0FQJYQ97T/starship-b-shine"
     },
     {
       "name": "Apple Music",
       "url": "https://music.apple.com/us/artist/starship-b-shine/1839052854",
-      "noteJa": "TuneCore掲載リンク",
-      "noteEn": "Link listed on TuneCore"
+      "noteJa": "",
+      "noteEn": ""
     },
     {
       "name": "Spotify",
       "url": "https://open.spotify.com/artist/3ByT7wSgD19sqpZUBif2GL",
-      "noteJa": "TuneCore掲載リンク",
-      "noteEn": "Link listed on TuneCore"
+      "noteJa": "",
+      "noteEn": ""
     }
   ],
   "contactEmail": "starshipbshine7@gmail.com",
