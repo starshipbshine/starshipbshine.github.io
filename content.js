@@ -96,7 +96,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2027-05-29",
@@ -116,7 +118,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2027-04-17",
@@ -136,7 +140,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2027-03-21",
@@ -156,7 +162,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2026-12-30",
@@ -166,10 +174,10 @@ window.SSBS = {
       "venueEn": "Music Bar singer, Uto",
       "time": "OPEN 19:30 / START 20:00",
       "price": "¥1,000 + drink ¥500",
-      "url": "https://starshipbshine.grupo.jp/blog/7165093",
-      "status": "announced",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "url": "",
+      "status": "confirmed",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-5",
       "photos": [
         {
@@ -257,27 +265,43 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "・めめもり\n・刹那レアルタ\n・STARSHIP B SHINE",
+      "performersEn": "・Mememori\n・Setsuna Realta\n・STARSHIP B SHINE",
+      "mapUrl": "https://maps.app.goo.gl/YFv6SHP2uF5ftSAx5",
+      "mapAddress": "〒869-0431 熊本県宇土市本町４丁目１８",
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13432.172380814738!2d130.64281701804663!3d32.684899549282086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540890543ee6fcf%3A0x5f7bbffacf1eca89!2z6Z-z5qW96YWS5aC0c2luZ2Vy!5e0!3m2!1sja!2sjp!4v1798860523599!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
     {
       "date": "2026-12-20",
-      "ja": "SSBS ライブ",
-      "en": "SSBS Live",
+      "ja": "「ROCKだヨ！ 全員集合」 Vol.11",
+      "en": "\"It’s Rock! Everyone Gather 'Round\" Vol. 11",
       "venueJa": "ONE DROP",
       "venueEn": "ONE DROP",
       "time": "OPEN 18:00 / START 18:30",
       "price": "ADV ¥2,500 / DOOR ¥3,000 + 1 drink",
-      "url": "https://starshipbshine.grupo.jp/blog/7214064",
+      "url": "",
       "status": "archive",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-6",
-      "photos": [],
-      "poster": "",
+      "photos": [
+        {
+          "src": "assets/upload-mydvbufs-cvzcec.webp",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-mydvbpfv-1ec0nv5.webp",
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "・Oh-Yeah\n・THE PROUDONES\n・SNARE\n・ROCKET QUEEN\n・STARSHIP B SHINE",
+      "performersEn": "・Oh-Yeah\n・THE PROUDONES\n・SNARE\n・ROCKET QUEEN\n・STARSHIP B SHINE",
+      "mapAddress": "〒861-2102 熊本県熊本市東区沼山津１丁目１−２１",
+      "mapUrl": "https://maps.app.goo.gl/Xx32DqAvN2J6ho9Z8",
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3354.5647308832094!2d130.77190367626378!3d32.77728227366365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f23e5a26bab3%3A0x882f5368d3d85a43!2sONE%20DROP%20Dining%20Studio!5e0!3m2!1sja!2sjp!4v1798860706075!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
     {
       "date": "2026-11-14",
@@ -285,19 +309,65 @@ window.SSBS = {
       "en": "Uto Rock Festival",
       "venueJa": "宇土マリーナ",
       "venueEn": "Uto Marina",
-      "time": "",
-      "price": "",
+      "time": "OPEN 09:50  START 10:00",
+      "price": "Free",
       "url": "https://starshipbshine.grupo.jp/blog/7148972",
-      "status": "archive",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "status": "confirmed",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-7",
-      "photos": [],
-      "poster": "",
+      "photos": [
+        {
+          "src": "assets/upload-myckza2c-exiczx.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2d-16u7l32.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2e-l5nx6n.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2g-p2olrs.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2h-kdyz12.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2i-h4b5ir.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2k-2w3uwe.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myckza2l-6y9khg.avif",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-myckys59-dnjj4m.avif",
       "announcement": false,
-      "announcementDate": "",
+      "announcementDate": "2027-01-01",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "mapAddress": "〒869-3173 熊本県宇土市下網田町３０８４−１",
+      "mapUrl": "https://maps.app.goo.gl/L351JMjG4rsgvEcw8",
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3358.890576587882!2d130.517450388855!3d32.66235590000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354062a5f6b39f99%3A0x892e77eaae15da80!2z5a6H5Zyf44Oe44Oq44O844OK!5e0!3m2!1sja!2sjp!4v1798860184535!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>",
+      "performersJa": "・宇土中・高吹奏楽部\n・THE SINGERS\n・Niicky Boriban\n・気まぐれ with P\n・LUNATIC jp\n・STARSHIP B SHINE\n・Takuya Nagabuchi\n・NOBU",
+      "performersEn": "・Uto Junior & Senior High School Wind Orchestra\n・THE SINGERS\n・Niicky Boriban\n・Kimagure with P\n・LUNATIC jp\n・STARSHIP B SHINE\n・Takuya Nagabuchi\n・NOBU"
     },
     {
       "date": "2026-10-18",
@@ -307,17 +377,80 @@ window.SSBS = {
       "venueEn": "Live Space ZERO",
       "time": "OPEN 17:00 / START 17:30",
       "price": "ADV ¥2,500 / DOOR ¥3,000 + drink ¥500",
-      "url": "https://starshipbshine.grupo.jp/blog/7085566",
-      "status": "archive",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "url": "",
+      "status": "confirmed",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-8",
-      "photos": [],
-      "poster": "",
-      "announcement": false,
-      "announcementDate": "",
+      "photos": [
+        {
+          "src": "assets/upload-myclfotv-z1wj4z.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfotw-1xw15e0.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfotx-59kq4a.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfoty-pwymli.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfotz-1ufypy5.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou0-6093ri.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou2-16bjhrp.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou3-14pguo3.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou4-1l8a30l.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou5-14qpr4n.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou6-1kjiw5b.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-myclfou7-129h3nv.avif",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-myclfdjh-16g1rym.avif",
+      "announcement": true,
+      "announcementDate": "2027-01-01",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2026-10-03",
@@ -325,19 +458,62 @@ window.SSBS = {
       "en": "Shou Ongaku Ki vol.4",
       "venueJa": "studio JAM",
       "venueEn": "studio JAM",
-      "time": "",
-      "price": "",
-      "url": "https://starshipbshine.grupo.jp/blog/7101410",
-      "status": "archive",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "time": "OPEN 15:30 STARET 16:00",
+      "price": "￥2,500",
+      "url": "",
+      "status": "confirmed",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-9",
-      "photos": [],
-      "poster": "",
+      "photos": [
+        {
+          "src": "assets/upload-mycljhb6-1ewpfzj.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhb7-csh7z7.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhb9-1qc2jv8.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhba-afq4z.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhbc-or754y.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhbd-1fggp5y.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhbh-1xdjrf8.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mycljhbf-q6uzgo.webp",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-mycljaix-2ng4yw.avif",
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2026-09-05",
@@ -347,17 +523,248 @@ window.SSBS = {
       "venueEn": "Kumamoto B.9 V1 & V2",
       "time": "OPEN 13:15 / START 13:30",
       "price": "ADV ¥1,000 / DOOR ¥1,400 + drink ¥600",
-      "url": "https://starshipbshine.grupo.jp/blog/7031730",
-      "status": "archive",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "url": "",
+      "status": "confirmed",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-10",
-      "photos": [],
-      "poster": "",
+      "photos": [
+        {
+          "src": "assets/upload-mydvh5hf-hr38ym.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hg-bxfl8b.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hh-1cj3yhi.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hj-15m7vg5.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hk-pjb17m.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hl-1hdka4g.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hm-1pjds63.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hn-17i9c5r.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ho-1cjm457.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hp-1hol0ze.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hq-1m62zb6.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hr-1s64792.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hs-13nzrn6.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ht-o1mw6v.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hu-1vbqics.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hv-1tesc9x.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hv-p0950j.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hw-a3w5yv.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hx-xlesz6.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hy-1p9j70o.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5hz-h3i591.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i0-1j36kqd.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i1-sd0smr.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i1-1sivjhl.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i3-4v2new.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i3-1sxp2oo.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i4-85t7ik.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i5-nmkaze.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i6-1aenp5u.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i7-hcts6w.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i8-14ps020.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i8-1yyamdz.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5i9-1xr1qp4.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ia-rm1sxr.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ib-6dhnsu.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ic-14xxsuc.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5id-ylt7uz.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ie-1mbg1j4.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ie-1ire7m6.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5if-1dl8x90.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ig-6e5zo6.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ih-8xz410.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ii-aor0eg.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ij-k9t467.avif",
+          "ja": "",
+          "en": ""
+        },
+        {
+          "src": "assets/upload-mydvh5ik-6sl1wk.avif",
+          "ja": "",
+          "en": ""
+        }
+      ],
+      "poster": "assets/upload-mydvgkhm-1rupy6e.avif",
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "・SNARE\n・Rt.Lowers\n・SPRING-MAN\n・Melt in Sound\n・肥後神殿\n・Atmic Mew\n・SHIROST\n・ヤンキーオリンピック\n・NO FILTER\n・Noct-on\n・GHEME\n・VARS\n・トカレフ侍\n・STRANGE FELLOWS\n・SS！ MARK Ⅲ！　（福岡）\n・ne-co…\n・STARSHIP B SHINE",
+      "performersEn": "・SNARE\n・Rt.Lowers\n・SPRING-MAN\n・Melt in Sound\n・Higo Shinden\n・Atmic Mew\n・SHIROST\n・Yankee Olympic\n・NO FILTER\n・Noct-on\n・GHEME\n・VARS\n・Tokarev Samurai\n・STRANGE FELLOWS\n・SS! MARK III! (Fukuoka)\n・ne-co…\n・STARSHIP B SHINE",
+      "mapAddress": "〒860-0846 熊本県熊本市中央区城東町５−１３",
+      "mapUrl": "https://maps.app.goo.gl/5sTKheYNu5AHE534A",
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13413.921453639681!2d130.70052366762627!3d32.80603497842166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f40f2b20db95%3A0x912e1c5e2053a1be!2z54aK5pysIEIuOQ!5e0!3m2!1sja!2sjp!4v1798860961981!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
     {
       "date": "2026-07-12",
@@ -367,17 +774,22 @@ window.SSBS = {
       "venueEn": "Music Bar Slap",
       "time": "OPEN 18:45 / START 19:00",
       "price": "¥2,500 (1 drink included)",
-      "url": "https://starshipbshine.grupo.jp/blog/7031711",
-      "status": "archive",
-      "notesJa": "旧サイトの公演記事。",
-      "notesEn": "Original event listing.",
+      "url": "",
+      "status": "confirmed",
+      "notesJa": "",
+      "notesEn": "",
       "id": "live-11",
       "photos": [],
-      "poster": "",
+      "poster": "assets/upload-mydvmu2v-1hvp1yv.webp",
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "・しょちゃ\n・DELAY\n・暁のLys\n・STARSHIP B SHINE",
+      "performersEn": "・Shocha\n・DELAY\n・Akatsuki no Lys\n・STARSHIP B SHINE",
+      "mapAddress": "〒860-0803 熊本県熊本市中央区新市街６−２",
+      "mapUrl": "https://maps.app.goo.gl/yctB1Fa3vYgCBA7S8",
+      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3353.731562166906!2d130.70465117626514!3d32.79937627365489!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f472ea418079%3A0x993f998fa3033db1!2zTXVzaWMgQmFyIHNsYXAgKOODn-ODpeODvOOCuOODg-OCr-ODkOODvOODu-OCueODqeODg-ODlyk!5e0!3m2!1sja!2sjp!4v1798861270428!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
     },
     {
       "date": "2026-05-23",
@@ -397,7 +809,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2026-05-02",
@@ -417,7 +831,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2026-02-08",
@@ -437,7 +853,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-12-30",
@@ -457,7 +875,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-11-23",
@@ -477,7 +897,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-11-15",
@@ -497,7 +919,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-10-19",
@@ -517,7 +941,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-09-23",
@@ -537,7 +963,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-08-23",
@@ -557,7 +985,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-07-20",
@@ -577,7 +1007,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-07-13",
@@ -597,7 +1029,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-04-20",
@@ -617,7 +1051,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2025-01-12",
@@ -637,7 +1073,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-11-23",
@@ -657,7 +1095,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-11-16",
@@ -677,7 +1117,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-10-20",
@@ -697,7 +1139,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-10-05",
@@ -717,7 +1161,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-09-22",
@@ -737,7 +1183,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-07-13",
@@ -757,7 +1205,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-05-26",
@@ -777,7 +1227,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-02-18",
@@ -797,7 +1249,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-01-27",
@@ -817,7 +1271,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2024-01-06",
@@ -837,7 +1293,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-11-04",
@@ -857,7 +1315,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-10-29",
@@ -877,7 +1337,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-08-27",
@@ -897,7 +1359,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-07-22",
@@ -917,7 +1381,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-04-29",
@@ -937,7 +1403,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-04-23",
@@ -957,7 +1425,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2023-02-18",
@@ -977,7 +1447,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-11-19",
@@ -997,7 +1469,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-10-09",
@@ -1017,7 +1491,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-10-02",
@@ -1037,7 +1513,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-09-11",
@@ -1057,7 +1535,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-07-09",
@@ -1077,7 +1557,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-07-02",
@@ -1097,7 +1579,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-02-26",
@@ -1117,7 +1601,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2022-01-22",
@@ -1137,7 +1623,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     },
     {
       "date": "2021-10-17",
@@ -1157,7 +1645,9 @@ window.SSBS = {
       "announcement": false,
       "announcementDate": "",
       "announcementJa": "",
-      "announcementEn": ""
+      "announcementEn": "",
+      "performersJa": "",
+      "performersEn": ""
     }
   ],
   "media": [
@@ -1280,8 +1770,8 @@ window.SSBS = {
     "taglineEn": "TIMELESS ROCK, ENDLESS JOURNEY",
     "heroCaptionJa": "",
     "heroCaptionEn": "",
-    "profileTitleJa": "記憶と星のあいだ。",
-    "profileTitleEn": "Between memory\nand the stars.",
+    "profileTitleJa": "",
+    "profileTitleEn": "",
     "profileJa": "2021年5月、熊本で結成。時代を超えて響くロックを届けるバンド。熊本・福岡を中心に活動。2023年に奥野慎次郎、2025年1月に小山柊が加入。船津祐樹は休養中。初代ドラマーは古澤由裕（Bravo）。",
     "profileEn": "Formed in Kumamoto in May 2021, SSBS delivers timeless rock, performing mainly in Kumamoto and Fukuoka. Shinjiro Okuno joined in 2023, and Shu Oyama in January 2025. Founding guitarist Yuki Funatsu is on hiatus; the original drummer was Bravo Furusawa.",
     "profileNoteJa": "",
@@ -1312,7 +1802,7 @@ window.SSBS = {
     "glow": "#152a47",
     "fontSize": 16,
     "heroSize": 100,
-    "previewNotice": true
+    "previewNotice": false
   },
   "albums": [
     {
@@ -1401,15 +1891,6 @@ window.SSBS = {
       "ja": "ONE DROP（記事参照）",
       "en": "ONE DROP (event listing)",
       "url": "https://starshipbshine.grupo.jp/album/7168963",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
-      "date": "2026-11-14",
-      "ja": "Uto marina",
-      "en": "Uto marina",
-      "url": "https://starshipbshine.grupo.jp/album/7168958",
       "src": "",
       "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
       "noteEn": "Original album; see source for image availability."
@@ -1782,6 +2263,15 @@ window.SSBS = {
       "src": "",
       "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
       "noteEn": "Original album; see source for image availability."
+    },
+    {
+      "date": "2026-11-14",
+      "ja": "宇土 Rock Festival",
+      "en": "Uto Rock Festival",
+      "url": "",
+      "src": "assets/upload-myckrtyp-wldf5e.avif",
+      "noteJa": "",
+      "noteEn": ""
     }
   ],
   "contactUrl": "https://starshipbshine.grupo.jp/free3671040",
