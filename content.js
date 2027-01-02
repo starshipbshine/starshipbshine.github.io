@@ -2248,15 +2248,6 @@ window.SSBS = {
       "src": "",
       "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
       "noteEn": "Original album; see source for image availability."
-    },
-    {
-      "date": "2026-11-14",
-      "ja": "宇土 Rock Festival",
-      "en": "Uto Rock Festival",
-      "url": "",
-      "src": "assets/upload-myckrtyp-wldf5e.avif",
-      "noteJa": "",
-      "noteEn": ""
     }
   ],
   "contactUrl": "https://starshipbshine.grupo.jp/free3671040",
