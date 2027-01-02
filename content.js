@@ -480,7 +480,9 @@ window.SSBS = {
       "announcementJa": "",
       "announcementEn": "",
       "performersJa": "",
-      "performersEn": ""
+      "performersEn": "",
+      "mapUrl": "https://maps.app.goo.gl/8rLVHPyEWEbRrrbVA",
+      "mapEmbed": ""
     },
     {
       "date": "2026-10-03",
@@ -543,7 +545,9 @@ window.SSBS = {
       "announcementJa": "",
       "announcementEn": "",
       "performersJa": "",
-      "performersEn": ""
+      "performersEn": "",
+      "mapUrl": "https://maps.app.goo.gl/Kh7JYmUnz94SZJdW6",
+      "mapEmbed": ""
     },
     {
       "date": "2026-09-05",
@@ -794,7 +798,7 @@ window.SSBS = {
       "performersEn": "・SNARE\n・Rt.Lowers\n・SPRING-MAN\n・Melt in Sound\n・Higo Shinden\n・Atmic Mew\n・SHIROST\n・Yankee Olympic\n・NO FILTER\n・Noct-on\n・GHEME\n・VARS\n・Tokarev Samurai\n・STRANGE FELLOWS\n・SS! MARK III! (Fukuoka)\n・ne-co…\n・STARSHIP B SHINE",
       "mapAddress": "",
       "mapUrl": "https://maps.app.goo.gl/5sTKheYNu5AHE534A",
-      "mapEmbed": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13413.921453639681!2d130.70052366762627!3d32.80603497842166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f40f2b20db95%3A0x912e1c5e2053a1be!2z54aK5pysIEIuOQ!5e0!3m2!1sja!2sjp!4v1798860961981!5m2!1sja!2sjp\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>"
+      "mapEmbed": ""
     },
     {
       "date": "2026-07-12",
@@ -841,7 +845,8 @@ window.SSBS = {
       "announcementJa": "",
       "announcementEn": "",
       "performersJa": "",
-      "performersEn": ""
+      "performersEn": "",
+      "mapUrl": "https://maps.app.goo.gl/dDuC4A1S3ydhvndh9"
     },
     {
       "date": "2026-05-02",
@@ -863,7 +868,8 @@ window.SSBS = {
       "announcementJa": "",
       "announcementEn": "",
       "performersJa": "",
-      "performersEn": ""
+      "performersEn": "",
+      "mapUrl": "https://maps.app.goo.gl/2tzQj27MYMzNk3tz8"
     },
     {
       "date": "2026-02-08",
