@@ -1908,51 +1908,6 @@ window.SSBS = {
   ],
   "photoAlbums": [
     {
-      "date": "2026-12-30",
-      "ja": "Singer",
-      "en": "Singer",
-      "url": "https://starshipbshine.grupo.jp/album/7168961",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
-      "date": "2026-12-20",
-      "ja": "ONE DROP（記事参照）",
-      "en": "ONE DROP (event listing)",
-      "url": "https://starshipbshine.grupo.jp/album/7168963",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
-      "date": "2026-10-18",
-      "ja": "Zero",
-      "en": "Zero",
-      "url": "https://starshipbshine.grupo.jp/album/7168949",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
-      "date": "2026-10-03",
-      "ja": "studio JAM",
-      "en": "studio JAM",
-      "url": "https://starshipbshine.grupo.jp/album/7161785",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
-      "date": "2026-09-05",
-      "ja": "B9 V1 & V2",
-      "en": "B9 V1 & V2",
-      "url": "https://starshipbshine.grupo.jp/album/7121085",
-      "src": "",
-      "noteJa": "旧サイトのアルバム（写真の有無・内容はリンク先参照）",
-      "noteEn": "Original album; see source for image availability."
-    },
-    {
       "date": "2026-05-23",
       "ja": "B9 V1",
       "en": "B9 V1",
